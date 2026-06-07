@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-class Stash < Formula
+class Opiestash < Formula
   desc "Local-first encrypted manager for development environments"
   homepage "https://github.com/opieeipo/stash"
   url "https://github.com/opieeipo/stash/releases/download/v0.3.0/stash-0.3.0-all.jar"

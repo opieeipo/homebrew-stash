@@ -5,7 +5,8 @@ A local-first, encrypted manager for development environments.
 ## CLI
 
 ```console
-brew install opieeipo/stash/stash
+brew tap opieeipo/stash
+brew install opiestash      # installs the `stash` command
 stash --version
 ```
 
